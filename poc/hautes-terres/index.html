@@ -1,0 +1,760 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Domaine des Hautes Terres — Faugères AOP, organic, export</title>
+<meta name="description" content="Fourteen hectares of schist above Faugères, farmed organically. Three cuvées, technical sheets and export terms for importers and distributors.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#efebe2;
+  --paper-2:#e6e0d2;
+  --ink:#20262a;
+  --muted:#5a6164;
+  --line:rgba(32,38,42,.16);
+  --line-strong:rgba(32,38,42,.34);
+  --oxide:#8c3a20;
+  --garrigue:#4f5d45;
+  --sand:#d8cfba;
+  --label:#f5f1e6;
+  --serif:"Instrument Serif",Georgia,serif;
+  --sans:"IBM Plex Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --max:1180px;
+  --pad:clamp(20px,4vw,44px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:var(--sans);font-size:16px;line-height:1.55;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+::selection{background:var(--oxide);color:#f7f3e9}
+:focus-visible{outline:2px solid var(--oxide);outline-offset:3px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:var(--paper);padding:10px 14px;z-index:100}
+.skip:focus{left:12px;top:12px}
+
+/* ── Header ─────────────────────────────────────────── */
+.site-header{position:sticky;top:0;z-index:40;background:var(--paper);border-bottom:1px solid var(--line)}
+.strata{height:6px;background:
+  repeating-linear-gradient(180deg,
+    rgba(32,38,42,.55) 0 1px, transparent 1px 4px,
+    rgba(32,38,42,.22) 4px 5px, transparent 5px 9px,
+    rgba(32,38,42,.4) 9px 10px, transparent 10px 14px,
+    rgba(32,38,42,.14) 14px 15px, transparent 15px 20px);
+  opacity:.5}
+.header-in{max-width:var(--max);margin:0 auto;padding:14px var(--pad);display:flex;align-items:center;gap:28px}
+.wordmark{display:flex;flex-direction:column;line-height:1.05;text-decoration:none;letter-spacing:.16em;font-family:var(--mono);font-size:11px;text-transform:uppercase}
+.wordmark strong{font-family:var(--serif);font-size:21px;letter-spacing:.02em;font-weight:400;text-transform:none}
+.nav{display:flex;gap:22px;margin-left:auto}
+.nav a{font-size:13.5px;text-decoration:none;color:var(--muted);letter-spacing:.01em;padding:4px 0;border-bottom:1px solid transparent}
+.nav a:hover{color:var(--ink);border-bottom-color:var(--ink)}
+.lang{display:flex;border:1px solid var(--line-strong);font-family:var(--mono);font-size:11px}
+.lang button{appearance:none;border:0;background:transparent;padding:5px 8px;cursor:pointer;font:inherit;color:var(--muted);letter-spacing:.06em}
+.lang button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+@media(max-width:820px){
+  .header-in{flex-wrap:wrap;gap:10px 16px;padding-bottom:8px}
+  .nav{order:3;width:100%;margin-left:0;gap:20px;overflow-x:auto;padding:2px 0 2px}
+  .nav a{white-space:nowrap}
+}
+
+/* ── Shared section furniture ────────────────────────── */
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.section{padding:clamp(56px,8vw,104px) 0;border-top:1px solid var(--line)}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:clamp(28px,4vw,48px)}
+.section-head h2{font-family:var(--serif);font-weight:400;font-size:clamp(2rem,4vw,3.2rem);line-height:1;margin:0;letter-spacing:-.01em}
+.section-note{font-family:var(--mono);font-size:11px;color:var(--muted);text-align:right;line-height:1.5;max-width:30ch}
+.lede{font-size:clamp(1.05rem,1.4vw,1.25rem);max-width:62ch;color:#33393c}
+.mono{font-family:var(--mono);font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+
+/* ── Hero ───────────────────────────────────────────── */
+.hero{display:grid;grid-template-columns:7fr 5fr;gap:clamp(28px,5vw,64px);align-items:start;padding:clamp(44px,7vw,88px) 0 clamp(48px,6vw,76px)}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.5rem,5.6vw,4.9rem);line-height:.98;letter-spacing:-.02em;margin:0 0 24px;max-width:15ch}
+.hero h1 em{font-style:italic;color:var(--oxide)}
+.hero p{max-width:38ch;margin:0 0 30px;color:#33393c}
+.actions{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-size:14px;padding:12px 18px;border:1px solid var(--ink);background:var(--ink);color:var(--paper);transition:background .18s,color .18s}
+.btn:hover{background:transparent;color:var(--ink)}
+.btn-ghost{background:transparent;color:var(--ink);border-color:var(--line-strong)}
+.btn-ghost:hover{border-color:var(--ink)}
+.arrow{font-family:var(--mono);font-size:13px}
+@media(max-width:900px){.hero{grid-template-columns:1fr}.hero h1{max-width:18ch}}
+
+/* Export label object */
+.label-figure{margin:0;justify-self:end;width:min(100%,340px)}
+.label-card{
+  background:var(--label);border:1px solid var(--line-strong);padding:26px 24px 20px;
+  aspect-ratio:3/4;display:flex;flex-direction:column;justify-content:space-between;
+  box-shadow:0 1px 0 rgba(32,38,42,.08);
+  position:relative;
+}
+.label-card::after{content:"";position:absolute;inset:8px;border:1px solid var(--line);pointer-events:none}
+.label-top{display:flex;justify-content:space-between;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.label-name{font-family:var(--serif);font-size:clamp(26px,3vw,34px);line-height:1;text-align:center;margin:0;letter-spacing:.01em}
+.label-app{font-family:var(--mono);font-size:10.5px;letter-spacing:.3em;text-align:center;text-transform:uppercase;color:var(--oxide);margin:14px 0 0}
+.label-rule{height:1px;background:var(--line-strong);margin:16px 0}
+.label-rows{font-family:var(--mono);font-size:9.5px;line-height:1.9;text-transform:uppercase;letter-spacing:.05em;color:#3d4346}
+.label-rows span{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line)}
+.label-foot{display:flex;justify-content:space-between;align-items:flex-end;font-family:var(--mono);font-size:9px;letter-spacing:.06em;color:var(--muted);text-transform:uppercase}
+.label-caption{font-family:var(--mono);font-size:10.5px;color:var(--muted);margin-top:10px;line-height:1.6}
+
+/* ── Facts table ───────────────────────────────────── */
+.facts{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(28px,5vw,64px);align-items:start}
+.facts p{margin:0 0 16px;max-width:52ch;color:#33393c}
+.facts p:last-child{margin-bottom:0}
+.fact-table{width:100%;border-collapse:collapse;font-size:13.5px}
+.fact-table th,.fact-table td{text-align:left;padding:9px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.fact-table th{font-family:var(--mono);font-size:10.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);font-weight:500;width:38%}
+.fact-table td{color:#2b3134}
+.terroir-figure{margin:28px 0 0}
+.terroir-figure svg{width:100%;height:auto}
+.terroir-caption{font-family:var(--mono);font-size:10.5px;color:var(--muted);margin-top:6px}
+@media(max-width:900px){.facts{grid-template-columns:1fr}}
+
+/* ── Wines ──────────────────────────────────────────── */
+.wines{border-top:1px solid var(--line-strong)}
+.wine{border-bottom:1px solid var(--line)}
+.wine-head{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,2fr) 110px 130px;gap:20px;align-items:baseline;padding:22px 0;cursor:pointer;background:none;border:0;width:100%;text-align:left;font:inherit;color:inherit;transition:background .18s}
+.wine-head:hover{background:var(--paper-2)}
+.wine-name{display:block;font-family:var(--serif);font-size:clamp(1.35rem,2.4vw,1.9rem);line-height:1.1;margin:0}
+.wine-name span{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:6px}
+.wine-blend{display:block;font-size:13.5px;color:#3d4346;margin:0}
+.wine-price{display:block;font-family:var(--mono);font-size:13px;text-align:right;white-space:nowrap}
+.wine-price small{display:block;font-size:9.5px;color:var(--muted);letter-spacing:.04em}
+.disclosure{font-family:var(--mono);font-size:11px;text-align:right;color:var(--oxide);white-space:nowrap}
+.wine-panel{display:none;padding:4px 0 30px}
+.wine-panel[open],.wine-panel.is-open{display:block}
+.wine-panel .panel-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(24px,4vw,56px)}
+.spec{width:100%;border-collapse:collapse;font-size:12.8px}
+.spec th,.spec td{padding:7px 0;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.spec th{font-family:var(--mono);font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:500;width:46%}
+.tasting p{margin:0 0 12px;font-size:14px;max-width:46ch}
+.panel-actions{margin-top:16px}
+.panel-actions a{font-size:13px;color:var(--oxide);text-decoration:none;border-bottom:1px solid currentColor}
+@media(max-width:820px){
+  .wine-head{grid-template-columns:1fr auto;grid-template-areas:"name price" "blend disc";gap:6px 16px}
+  .wine-name{grid-area:name}.wine-price{grid-area:price}.wine-blend{grid-area:blend}.disclosure{grid-area:disc}
+  .wine-panel .panel-grid{grid-template-columns:1fr}
+}
+
+/* ── Export ─────────────────────────────────────────── */
+.markets{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:8px}
+.markets caption{text-align:left;font-family:var(--mono);font-size:10.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);padding-bottom:8px}
+.markets th,.markets td{padding:11px 12px 11px 0;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.markets thead th{font-family:var(--mono);font-size:10px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);font-weight:500;border-bottom:1px solid var(--line-strong)}
+.markets td:first-child{font-weight:500}
+.status{display:inline-flex;align-items:center;gap:7px;font-family:var(--mono);font-size:10.5px;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap}
+.status::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--garrigue);flex:none}
+.status.open::before{background:var(--oxide)}
+.export-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:clamp(28px,5vw,64px);margin-top:clamp(30px,4vw,48px)}
+.export-note{background:var(--paper-2);border:1px solid var(--line);padding:22px 22px 18px}
+.export-note h3{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;margin:0 0 14px;color:var(--muted);font-weight:500}
+.export-note dl{margin:0;display:grid;gap:10px}
+.export-note dt{font-size:13px;font-weight:500}
+.export-note dd{margin:0;font-size:12.8px;color:#3d4346}
+.cert-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:clamp(30px,4vw,48px)}
+.cert{background:var(--paper);padding:18px}
+.cert strong{display:block;font-size:14px;margin-bottom:4px}
+.cert span{font-size:12.5px;color:#3d4346}
+.docs{margin-top:26px;font-size:13.5px;color:#33393c}
+.docs ul{margin:8px 0 0;padding-left:18px;columns:2;column-gap:36px}
+.docs li{margin-bottom:6px}
+@media(max-width:900px){.export-grid{grid-template-columns:1fr}.cert-strip{grid-template-columns:1fr}.docs ul{columns:1}}
+
+/* ── Contact ────────────────────────────────────────── */
+.contact-grid{display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(28px,5vw,72px);align-items:start}
+.contact-intro p{max-width:40ch;color:#33393c}
+.contact-intro .mono{margin-top:22px;display:block;line-height:1.9;text-transform:none;letter-spacing:0;font-size:11.5px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px 18px}
+.field{display:flex;flex-direction:column;gap:6px}
+.field.full{grid-column:1/-1}
+label{font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+input,select,textarea{font:inherit;font-size:14px;color:var(--ink);background:transparent;border:1px solid var(--line-strong);border-radius:0;padding:10px 12px;width:100%}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--oxide);outline-offset:1px;border-color:var(--oxide)}
+textarea{resize:vertical;min-height:92px}
+.form-foot{grid-column:1/-1;display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:4px}
+.form-note{font-size:11.5px;color:var(--muted);max-width:34ch}
+.form-status{font-size:13.5px;color:var(--garrigue);margin:0}
+@media(max-width:820px){.contact-grid{grid-template-columns:1fr}form{grid-template-columns:1fr}}
+
+/* ── Footer ─────────────────────────────────────────── */
+.site-footer{border-top:1px solid var(--line-strong);padding:34px 0 46px;font-size:12.5px;color:var(--muted)}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px}
+.site-footer p{margin:0 0 8px;max-width:46ch}
+.site-footer .mono{display:block;margin-bottom:10px}
+.site-footer a{color:var(--muted)}
+.legal-alcohol{font-family:var(--mono);font-size:10.5px;letter-spacing:.04em;line-height:1.8;text-transform:uppercase;margin-top:26px;border-top:1px solid var(--line);padding-top:16px;max-width:none}
+@media(max-width:760px){.footer-grid{grid-template-columns:1fr}}
+
+/* ── Age gate ───────────────────────────────────────── */
+.age-gate{position:fixed;inset:0;z-index:60;background:var(--ink);color:var(--paper);display:flex;align-items:center;justify-content:center;padding:24px}
+.age-gate[hidden]{display:none}
+.age-box{max-width:440px;width:100%;border:1px solid rgba(239,235,226,.28);padding:clamp(26px,5vw,42px)}
+.age-box .mono{color:rgba(239,235,226,.65)}
+.age-box h2{font-family:var(--serif);font-weight:400;font-size:clamp(1.7rem,3.4vw,2.4rem);margin:10px 0 14px;line-height:1.05}
+.age-box p{font-size:13.5px;color:rgba(239,235,226,.82);max-width:36ch}
+.age-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.age-actions button{font:inherit;font-size:13.5px;padding:11px 16px;cursor:pointer;border:1px solid var(--paper);background:var(--paper);color:var(--ink)}
+.age-actions button.secondary{background:transparent;color:var(--paper)}
+.age-actions button:hover{opacity:.86}
+.age-refusal{font-size:12.5px;margin-top:16px;color:rgba(239,235,226,.75);display:none}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  *{animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+<div class="age-gate" id="ageGate" role="dialog" aria-modal="true" aria-labelledby="ageTitle">
+  <div class="age-box">
+    <span class="mono">Domaine des Hautes Terres</span>
+    <h2 id="ageTitle" data-i18n="age.title">This site presents alcoholic beverages.</h2>
+    <p data-i18n="age.text">Confirm that you are of legal drinking age in your country of residence.</p>
+    <div class="age-actions">
+      <button type="button" id="ageYes" data-i18n="age.yes">I am of legal age</button>
+      <button type="button" class="secondary" id="ageNo" data-i18n="age.no">Leave</button>
+    </div>
+    <p class="age-refusal" id="ageRefusal" data-i18n="age.refusal">You must be of legal drinking age to visit this site.</p>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="strata" aria-hidden="true"></div>
+  <div class="header-in">
+    <a class="wordmark" href="#main"><span data-i18n="brand.top">Domaine</span><strong>des Hautes Terres</strong></a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#estate" data-i18n="nav.estate">Estate</a>
+      <a href="#wines" data-i18n="nav.wines">Wines</a>
+      <a href="#export" data-i18n="nav.export">Export</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="fr" aria-pressed="false">FR</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <section class="hero">
+      <div>
+        <h1 data-i18n="hero.title">Fourteen hectares of schist above Faugères, farmed organically, sold in five markets.</h1>
+        <p data-i18n="hero.sub">We ship from Fos-sur-Mer to importers and distributors in the United Kingdom, Germany, Benelux, the United States and Japan. Technical sheets, allocations and logistics are on this page.</p>
+        <div class="actions">
+          <a class="btn" href="#export" data-i18n="hero.cta1">Export dossier</a>
+          <a class="btn btn-ghost" href="#wines" data-i18n="hero.cta2">Wines and technical sheets</a>
+        </div>
+      </div>
+      <figure class="label-figure">
+        <div class="label-card" aria-hidden="true">
+          <div class="label-top"><span>FR-34</span><span data-i18n="label.bio">Organic</span></div>
+          <div>
+            <p class="label-name">Domaine<br>des Hautes<br>Terres</p>
+            <p class="label-app">Faugères</p>
+            <div class="label-rule"></div>
+            <div class="label-rows">
+              <span><span data-i18n="label.app">Appellation</span><span>Faugères AOP</span></span>
+              <span><span data-i18n="label.vintage">Vintage</span><span>2022</span></span>
+              <span><span data-i18n="label.soil">Soil</span><span data-i18n="label.soilval">Schist</span></span>
+              <span><span data-i18n="label.vol">Volume</span><span>75 cl</span></span>
+              <span><span data-i18n="label.abv">Alcohol</span><span>13.5% vol</span></span>
+            </div>
+          </div>
+          <div class="label-foot"><span>Product of France</span><span>L. 23.04</span></div>
+        </div>
+        <figcaption class="label-caption" data-i18n="label.caption">One estate, three cuvées, one appellation. The export label is set in the same system as this dossier.</figcaption>
+      </figure>
+    </section>
+  </div>
+
+  <section class="section" id="estate">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 data-i18n="estate.title">The estate</h2>
+        <p class="section-note" data-i18n="estate.note">Faugères AOP · Languedoc · Since 2009</p>
+      </div>
+      <div class="facts">
+        <div>
+          <p data-i18n="estate.p1">The vineyard sits on schist slopes between 250 and 350 metres, above the village of Faugères in the Languedoc. The soil is thin, stony and poor, which keeps yields low and gives the wines their mineral edge.</p>
+          <p data-i18n="estate.p2">The estate has been farmed organically since 2019, certified by Ecocert for the European Union and the United States. Everything is hand-picked, vinified in small lots and aged in 600-litre demi-muids.</p>
+          <figure class="terroir-figure">
+            <svg viewBox="0 0 520 150" role="img" aria-labelledby="profileTitle profileDesc">
+              <title id="profileTitle">Schist slope profile</title>
+              <desc id="profileDesc">Elevation profile from 250 to 350 metres with three plot bands.</desc>
+              <path d="M0 128 L70 112 L130 100 L200 84 L270 70 L340 58 L410 48 L470 44 L520 40" fill="none" stroke="#20262a" stroke-width="1.4"/>
+              <path d="M0 128 L70 112 L130 100 L200 84 L270 70 L340 58 L410 48 L470 44 L520 40 L520 150 L0 150 Z" fill="#d8cfba" opacity=".45"/>
+              <g stroke="#20262a" stroke-opacity=".28" stroke-width="1" stroke-dasharray="3 4">
+                <line x1="0" y1="100" x2="520" y2="100"/><line x1="0" y1="62" x2="520" y2="62"/>
+              </g>
+              <g font-family="IBM Plex Mono, monospace" font-size="9" fill="#5a6164">
+                <text x="6" y="96">250 m</text><text x="6" y="58">300 m</text><text x="6" y="26">350 m</text>
+                <text x="300" y="142">schist · south-facing · 14 ha</text>
+              </g>
+              <g fill="#8c3a20"><circle cx="130" cy="100" r="2.6"/><circle cx="270" cy="70" r="2.6"/><circle cx="410" cy="48" r="2.6"/></g>
+            </svg>
+            <figcaption class="terroir-caption" data-i18n="estate.fig">Elevation profile: the three plot bands that make up the estate.</figcaption>
+          </figure>
+        </div>
+        <table class="fact-table">
+          <tbody>
+            <tr><th data-i18n="fact.app">Appellation</th><td>Faugères AOP</td></tr>
+            <tr><th data-i18n="fact.area">Surface</th><td data-i18n="fact.areaval">14 hectares, 3 plot bands</td></tr>
+            <tr><th data-i18n="fact.soil">Soil</th><td data-i18n="fact.soilval">Schist and sandstone</td></tr>
+            <tr><th data-i18n="fact.alt">Altitude</th><td data-i18n="fact.altval">250–350 m</td></tr>
+            <tr><th data-i18n="fact.cert">Certification</th><td data-i18n="fact.certval">Organic — EU and USDA NOP</td></tr>
+            <tr><th data-i18n="fact.var">Varieties</th><td data-i18n="fact.varval">Syrah, Grenache, Mourvèdre, Roussanne, Marsanne, Cinsault</td></tr>
+            <tr><th data-i18n="fact.yield">Average yield</th><td data-i18n="fact.yieldval">32 hl/ha</td></tr>
+            <tr><th data-i18n="fact.cellar">Cellar</th><td data-i18n="fact.cellarval">600-litre demi-muids, stainless steel</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="wines">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 data-i18n="wines.title">Three wines, one hillside</h2>
+        <p class="section-note" data-i18n="wines.note">Prices ex-cellar, EUR, per bottle. Minimum order: one mixed pallet.</p>
+      </div>
+      <p class="lede" data-i18n="wines.intro">Each cuvée comes from the same schist, picked by hand and vinified separately. Open a wine to read the full technical sheet.</p>
+
+      <div class="wines" style="margin-top:34px">
+        <article class="wine">
+          <button class="wine-head" type="button" aria-expanded="false" aria-controls="w1">
+            <span class="wine-name">Les Hautes Terres<span data-i18n="w1.type">Red · 2022</span></span>
+            <span class="wine-blend" data-i18n="w1.blend">Syrah 55% · Grenache 30% · Mourvèdre 15%</span>
+            <span class="wine-price">9,80 €<small data-i18n="w1.unit">per bottle</small></span>
+            <span class="disclosure" data-i18n="w1.more">Technical sheet +</span>
+          </button>
+          <div class="wine-panel" id="w1">
+            <div class="panel-grid">
+              <table class="spec">
+                <tbody>
+                  <tr><th data-i18n="spec.terroir">Terroir</th><td data-i18n="w1.terroir">Schist, south-facing, 280 m</td></tr>
+                  <tr><th data-i18n="spec.yield">Yield</th><td data-i18n="w1.yield">30 hl/ha</td></tr>
+                  <tr><th data-i18n="spec.vinif">Vinification</th><td data-i18n="w1.vinif">Hand-picked, 20-day maceration, wild yeast</td></tr>
+                  <tr><th data-i18n="spec.age">Ageing</th><td data-i18n="w1.age">12 months in 600 L demi-muids, 20% new</td></tr>
+                  <tr><th data-i18n="spec.alc">Alcohol</th><td>13.5% vol</td></tr>
+                  <tr><th data-i18n="spec.ph">pH</th><td>3.58</td></tr>
+                  <tr><th data-i18n="spec.ta">Total acidity</th><td>3.4 g/L H₂SO₄</td></tr>
+                  <tr><th data-i18n="spec.so2">Total SO₂</th><td>45 mg/L</td></tr>
+                  <tr><th data-i18n="spec.garde">Drinking window</th><td data-i18n="w1.garde">8–10 years</td></tr>
+                  <tr><th data-i18n="spec.pack">Packaging</th><td data-i18n="w1.pack">6-bottle cases, 100 cases per pallet</td></tr>
+                </tbody>
+              </table>
+              <div class="tasting">
+                <p data-i18n="w1.tasting">Blackberry and crushed stone, with the dry tannin of the schist. A wine for roast lamb and hard cheese, and one that gains complexity after five years in bottle.</p>
+                <p class="mono" data-i18n="w1.allocation">2026 allocation: 1,400 bottles</p>
+                <div class="panel-actions"><a href="#contact" data-i18n="wine.request">Request an allocation</a></div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="wine">
+          <button class="wine-head" type="button" aria-expanded="false" aria-controls="w2">
+            <span class="wine-name">Schiste Blanc<span data-i18n="w2.type">White · 2023</span></span>
+            <span class="wine-blend" data-i18n="w2.blend">Roussanne 60% · Marsanne 25% · Grenache blanc 15%</span>
+            <span class="wine-price">8,90 €<small data-i18n="w2.unit">per bottle</small></span>
+            <span class="disclosure" data-i18n="w2.more">Technical sheet +</span>
+          </button>
+          <div class="wine-panel" id="w2">
+            <div class="panel-grid">
+              <table class="spec">
+                <tbody>
+                  <tr><th data-i18n="spec.terroir">Terroir</th><td data-i18n="w2.terroir">Schist, east-facing, 320 m</td></tr>
+                  <tr><th data-i18n="spec.yield">Yield</th><td data-i18n="w2.yield">34 hl/ha</td></tr>
+                  <tr><th data-i18n="spec.vinif">Vinification</th><td data-i18n="w2.vinif">Direct press, settled 36 hours, wild yeast</td></tr>
+                  <tr><th data-i18n="spec.age">Ageing</th><td data-i18n="w2.age">6 months, 30% demi-muid, 70% stainless steel</td></tr>
+                  <tr><th data-i18n="spec.alc">Alcohol</th><td>13.0% vol</td></tr>
+                  <tr><th data-i18n="spec.ph">pH</th><td>3.40</td></tr>
+                  <tr><th data-i18n="spec.ta">Total acidity</th><td>3.6 g/L H₂SO₄</td></tr>
+                  <tr><th data-i18n="spec.so2">Total SO₂</th><td>38 mg/L</td></tr>
+                  <tr><th data-i18n="spec.garde">Drinking window</th><td data-i18n="w2.garde">3–5 years</td></tr>
+                  <tr><th data-i18n="spec.pack">Packaging</th><td data-i18n="w2.pack">6-bottle cases, 100 cases per pallet</td></tr>
+                </tbody>
+              </table>
+              <div class="tasting">
+                <p data-i18n="w2.tasting">White peach, fennel and a saline finish. Fermented dry and aged on fine lees, it holds up to grilled fish, shellfish and goat cheese.</p>
+                <p class="mono" data-i18n="w2.allocation">2026 allocation: 900 bottles</p>
+                <div class="panel-actions"><a href="#contact" data-i18n="wine.request">Request an allocation</a></div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="wine">
+          <button class="wine-head" type="button" aria-expanded="false" aria-controls="w3">
+            <span class="wine-name">Garrigue<span data-i18n="w3.type">Rosé · 2023</span></span>
+            <span class="wine-blend" data-i18n="w3.blend">Grenache 70% · Cinsault 30%</span>
+            <span class="wine-price">7,60 €<small data-i18n="w3.unit">per bottle</small></span>
+            <span class="disclosure" data-i18n="w3.more">Technical sheet +</span>
+          </button>
+          <div class="wine-panel" id="w3">
+            <div class="panel-grid">
+              <table class="spec">
+                <tbody>
+                  <tr><th data-i18n="spec.terroir">Terroir</th><td data-i18n="w3.terroir">Schist and clay, north-facing, 260 m</td></tr>
+                  <tr><th data-i18n="spec.yield">Yield</th><td data-i18n="w3.yield">36 hl/ha</td></tr>
+                  <tr><th data-i18n="spec.vinif">Vinification</th><td data-i18n="w3.vinif">Direct press, cold settling, wild yeast</td></tr>
+                  <tr><th data-i18n="spec.age">Ageing</th><td data-i18n="w3.age">4 months in stainless steel</td></tr>
+                  <tr><th data-i18n="spec.alc">Alcohol</th><td>12.5% vol</td></tr>
+                  <tr><th data-i18n="spec.ph">pH</th><td>3.35</td></tr>
+                  <tr><th data-i18n="spec.ta">Total acidity</th><td>3.5 g/L H₂SO₄</td></tr>
+                  <tr><th data-i18n="spec.so2">Total SO₂</th><td>32 mg/L</td></tr>
+                  <tr><th data-i18n="spec.garde">Drinking window</th><td data-i18n="w3.garde">2 years</td></tr>
+                  <tr><th data-i18n="spec.pack">Packaging</th><td data-i18n="w3.pack">6-bottle cases, 100 cases per pallet</td></tr>
+                </tbody>
+              </table>
+              <div class="tasting">
+                <p data-i18n="w3.tasting">Pale pink, with redcurrant, wild herbs and a dry, textured finish. Built for by-the-glass lists and for summer terraces.</p>
+                <p class="mono" data-i18n="w3.allocation">2026 allocation: 1,100 bottles</p>
+                <div class="panel-actions"><a href="#contact" data-i18n="wine.request">Request an allocation</a></div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="export">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 data-i18n="export.title">Export</h2>
+        <p class="section-note" data-i18n="export.note">60% of the annual production leaves France. Around 55,000 bottles a year.</p>
+      </div>
+      <p class="lede" data-i18n="export.intro">We work with one importer per market and protect their territory. Below are the current partners and the terms we ship on.</p>
+
+      <h3 class="mono" style="margin:36px 0 0" data-i18n="export.markets">Markets and partners</h3>
+      <table class="markets">
+        <thead>
+          <tr>
+            <th scope="col" data-i18n="th.market">Market</th>
+            <th scope="col" data-i18n="th.partner">Partner</th>
+            <th scope="col" data-i18n="th.terms">Terms</th>
+            <th scope="col" data-i18n="th.lead">Lead time</th>
+            <th scope="col" data-i18n="th.status">Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>United Kingdom</td><td data-i18n="mk.uk">Importer, London</td><td>FOB Fos-sur-Mer</td><td data-i18n="lt.68">6–8 weeks</td><td><span class="status open" data-i18n="st.open">Open for 2026</span></td></tr>
+          <tr><td>Germany</td><td data-i18n="mk.de">Distributor, Hamburg</td><td>FOB Fos-sur-Mer</td><td data-i18n="lt.68">6–8 weeks</td><td><span class="status open" data-i18n="st.open">Open for 2026</span></td></tr>
+          <tr><td>Netherlands, Belgium</td><td data-i18n="mk.nl">Agent, Amsterdam</td><td>FOB Fos-sur-Mer</td><td data-i18n="lt.57">5–7 weeks</td><td><span class="status" data-i18n="st.active">Active</span></td></tr>
+          <tr><td>United States</td><td data-i18n="mk.us">Importer, New York</td><td>FOB Fos-sur-Mer</td><td data-i18n="lt.810">8–10 weeks</td><td><span class="status" data-i18n="st.active">Active</span></td></tr>
+          <tr><td>Japan</td><td data-i18n="mk.jp">Importer, Tokyo</td><td>CIF Yokohama</td><td data-i18n="lt.1012">10–12 weeks</td><td><span class="status open" data-i18n="st.open">Open for 2026</span></td></tr>
+        </tbody>
+      </table>
+
+      <div class="export-grid">
+        <div>
+          <h3 class="mono" data-i18n="export.terms">Terms</h3>
+          <table class="fact-table" style="margin-top:8px">
+            <tbody>
+              <tr><th data-i18n="ex.moq">Minimum order</th><td data-i18n="ex.moqval">One pallet — 600 bottles, mixed cuvées allowed</td></tr>
+              <tr><th data-i18n="ex.pack">Packaging</th><td data-i18n="ex.packval">6-bottle cases, 100 cases per pallet, 11 pallets in a 20′ container</td></tr>
+              <tr><th data-i18n="ex.inc">Incoterms</th><td data-i18n="ex.incval">EXW, FOB Fos-sur-Mer, CIF on request</td></tr>
+              <tr><th data-i18n="ex.pay">Payment</th><td data-i18n="ex.payval">30% deposit, balance against documents</td></tr>
+              <tr><th data-i18n="ex.alloc">Allocation</th><td data-i18n="ex.allocval">Confirmed each January, after the previous harvest</td></tr>
+            </tbody>
+          </table>
+          <div class="docs">
+            <strong data-i18n="ex.docs">Shipping documents</strong>
+            <ul>
+              <li data-i18n="doc.1">VI1 and VI2 certificates</li>
+              <li data-i18n="doc.2">Certificate of analysis per lot</li>
+              <li data-i18n="doc.3">Organic certificate of inspection (TRACES NT)</li>
+              <li data-i18n="doc.4">Label artwork approved for each market</li>
+              <li data-i18n="doc.5">Commercial invoice and packing list</li>
+              <li data-i18n="doc.6">Health certificate on request</li>
+            </ul>
+          </div>
+        </div>
+        <aside class="export-note">
+          <h3 data-i18n="ex.side">At a glance</h3>
+          <dl>
+            <div><dt data-i18n="ex.s1t">Annual production</dt><dd data-i18n="ex.s1v">≈ 55,000 bottles</dd></div>
+            <div><dt data-i18n="ex.s2t">Export share</dt><dd data-i18n="ex.s2v">60% of volume</dd></div>
+            <div><dt data-i18n="ex.s3t">Markets served</dt><dd data-i18n="ex.s3v">5 countries, one importer per market</dd></div>
+            <div><dt data-i18n="ex.s4t">Trade fairs</dt><dd data-i18n="ex.s4v">Wine Paris (Feb), ProWein Düsseldorf (Mar), London Wine Fair (May)</dd></div>
+          </dl>
+        </aside>
+      </div>
+
+      <div class="cert-strip">
+        <div class="cert"><strong data-i18n="cert.1t">EU Organic</strong><span data-i18n="cert.1v">Certified by Ecocert, FR-BIO-01, since 2019.</span></div>
+        <div class="cert"><strong data-i18n="cert.2t">USDA NOP</strong><span data-i18n="cert.2v">Equivalent certification for the United States.</span></div>
+        <div class="cert"><strong data-i18n="cert.3t">Traceability</strong><span data-i18n="cert.3v">Plot-to-bottle records, lot numbers on every case.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 data-i18n="contact.title">Request an allocation</h2>
+        <p class="section-note" data-i18n="contact.note">Trade enquiries only. We answer within two working days.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-intro">
+          <p data-i18n="contact.p">Tell us your company, your market and the volume you are considering. We will send the price list, the technical sheets and the shipping schedule.</p>
+          <span class="mono">contact@hautes-terres.example<br>+33 4 67 00 00 00<br>Faugères, Hérault, France</span>
+        </div>
+        <form id="allocationForm" novalidate>
+          <div class="field"><label for="company" data-i18n="form.company">Company</label><input id="company" name="company" required autocomplete="organization"></div>
+          <div class="field"><label for="name" data-i18n="form.name">Contact name</label><input id="name" name="name" required autocomplete="name"></div>
+          <div class="field"><label for="email" data-i18n="form.email">Email</label><input id="email" name="email" type="email" required autocomplete="email"></div>
+          <div class="field"><label for="country" data-i18n="form.country">Country</label>
+            <select id="country" name="country" required>
+              <option value="uk">United Kingdom</option>
+              <option value="de">Germany</option>
+              <option value="nl">Netherlands / Belgium</option>
+              <option value="us">United States</option>
+              <option value="jp">Japan</option>
+              <option value="other" data-i18n="form.other">Other</option>
+            </select>
+          </div>
+          <div class="field"><label for="volume" data-i18n="form.volume">Volume (pallets)</label><input id="volume" name="volume" type="number" min="1" step="1" value="1" required></div>
+          <div class="field"><label for="wine" data-i18n="form.wine">Wine of interest</label>
+            <select id="wine" name="wine">
+              <option data-i18n="form.all">All three cuvées</option>
+              <option>Les Hautes Terres</option>
+              <option>Schiste Blanc</option>
+              <option>Garrigue</option>
+            </select>
+          </div>
+          <div class="field full"><label for="message" data-i18n="form.message">Message</label><textarea id="message" name="message" data-i18n-ph="form.ph"></textarea></div>
+          <div class="form-foot">
+            <button class="btn" type="submit" data-i18n="form.submit">Send request</button>
+            <p class="form-note" data-i18n="form.note">Demonstration form: nothing is sent and no data is stored.</p>
+          </div>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <span class="mono">Domaine des Hautes Terres</span>
+        <p data-i18n="foot.addr">Faugères, Hérault, France. Fictional estate created for a design demonstration.</p>
+      </div>
+      <div>
+        <span class="mono" data-i18n="foot.legal">Legal</span>
+        <p><a href="#" data-i18n="foot.legal1">Legal notice</a></p>
+        <p><a href="#" data-i18n="foot.legal2">Privacy</a></p>
+      </div>
+      <div>
+        <span class="mono" data-i18n="foot.credits">Credits</span>
+        <p data-i18n="foot.creditsval">Typography: Instrument Serif and IBM Plex, under the SIL Open Font License. No photographs used.</p>
+      </div>
+    </div>
+    <p class="legal-alcohol" data-i18n="foot.alcohol">Alcohol abuse is dangerous for health. Sale of alcohol to minors is prohibited. This is a demonstration website; the estate, people, prices and figures are fictional.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var I18N = {
+    en: {}, // source language, text already in markup
+    fr: {
+      "skip":"Aller au contenu",
+      "brand.top":"Domaine",
+      "nav.estate":"Domaine","nav.wines":"Vins","nav.export":"Export","nav.contact":"Contact",
+      "age.title":"Ce site présente des boissons alcoolisées.",
+      "age.text":"Confirmez que vous avez l'âge légal de consommation dans votre pays de résidence.",
+      "age.yes":"J'ai l'âge légal",
+      "age.no":"Quitter",
+      "age.refusal":"Vous devez avoir l'âge légal pour consulter ce site.",
+      "hero.title":"Quatorze hectares de schiste au-dessus de Faugères, cultivés en bio et vendus sur cinq marchés.",
+      "hero.sub":"Nous expédions depuis Fos-sur-Mer vers des importateurs et distributeurs au Royaume-Uni, en Allemagne, au Benelux, aux États-Unis et au Japon. Fiches techniques, allocations et logistique sont sur cette page.",
+      "hero.cta1":"Dossier export",
+      "hero.cta2":"Vins et fiches techniques",
+      "label.bio":"Bio",
+      "label.app":"Appellation","label.vintage":"Millésime","label.soil":"Sol","label.soilval":"Schiste","label.vol":"Volume","label.abv":"Alcool",
+      "label.caption":"Un domaine, trois cuvées, une appellation. L'étiquette d'export est composée dans le même système que ce dossier.",
+      "estate.title":"Le domaine",
+      "estate.note":"Faugères AOP · Languedoc · Depuis 2009",
+      "estate.p1":"La vigne occupe des pentes de schiste entre 250 et 350 mètres, au-dessus du village de Faugères, dans le Languedoc. Le sol est mince, caillouteux et pauvre, ce qui limite les rendements et donne aux vins leur tension minérale.",
+      "estate.p2":"Le domaine est conduit en agriculture biologique depuis 2019, certifié Ecocert pour l'Union européenne et les États-Unis. Tout est vendangé à la main, vinifié en petites cuves et élevé en demi-muids de 600 litres.",
+      "estate.fig":"Profil d'altitude : les trois bandes de parcelles qui composent le domaine.",
+      "fact.app":"Appellation","fact.area":"Surface","fact.areaval":"14 hectares, 3 bandes de parcelles",
+      "fact.soil":"Sol","fact.soilval":"Schiste et grès","fact.alt":"Altitude","fact.altval":"250–350 m",
+      "fact.cert":"Certification","fact.certval":"Biologique — UE et USDA NOP",
+      "fact.var":"Cépages","fact.varval":"Syrah, Grenache, Mourvèdre, Roussanne, Marsanne, Cinsault",
+      "fact.yield":"Rendement moyen","fact.yieldval":"32 hl/ha",
+      "fact.cellar":"Chai","fact.cellarval":"Demi-muids de 600 litres, cuves inox",
+      "wines.title":"Trois vins, une même pente",
+      "wines.note":"Prix départ chai, EUR, par bouteille. Commande minimum : une palette mixte.",
+      "wines.intro":"Chaque cuvée vient du même schiste, vendangée à la main et vinifiée séparément. Ouvrez un vin pour lire sa fiche technique complète.",
+      "w1.type":"Rouge · 2022","w1.blend":"Syrah 55 % · Grenache 30 % · Mourvèdre 15 %","w1.unit":"par bouteille","w1.more":"Fiche technique +",
+      "spec.terroir":"Terroir","w1.terroir":"Schiste, exposition sud, 280 m","spec.yield":"Rendement","w1.yield":"30 hl/ha",
+      "spec.vinif":"Vinification","w1.vinif":"Vendange manuelle, macération 20 jours, levures indigènes",
+      "spec.age":"Élevage","w1.age":"12 mois en demi-muids de 600 L, 20 % neufs",
+      "spec.alc":"Alcool","spec.ph":"pH","spec.ta":"Acidité totale","spec.so2":"SO₂ total",
+      "spec.garde":"Garde","w1.garde":"8–10 ans","spec.pack":"Conditionnement","w1.pack":"Caisses de 6, 100 caisses par palette",
+      "w1.tasting":"Mûre et pierre concassée, avec le tanin sec du schiste. Un vin pour l'agneau rôti et les fromages à pâte dure, qui gagne en complexité après cinq ans de bouteille.",
+      "w1.allocation":"Allocation 2026 : 1 400 bouteilles",
+      "wine.request":"Demander une allocation",
+      "w2.type":"Blanc · 2023","w2.blend":"Roussanne 60 % · Marsanne 25 % · Grenache blanc 15 %","w2.unit":"par bouteille","w2.more":"Fiche technique +",
+      "w2.terroir":"Schiste, exposition est, 320 m","w2.yield":"34 hl/ha",
+      "w2.vinif":"Pressurage direct, débourbage 36 heures, levures indigènes",
+      "w2.age":"6 mois, 30 % demi-muid, 70 % inox","w2.garde":"3–5 ans","w2.pack":"Caisses de 6, 100 caisses par palette",
+      "w2.tasting":"Pêche blanche, fenouil et finale saline. Fermenté sec et élevé sur lies fines, il tient les poissons grillés, les coquillages et les fromages de chèvre.",
+      "w2.allocation":"Allocation 2026 : 900 bouteilles",
+      "w3.type":"Rosé · 2023","w3.blend":"Grenache 70 % · Cinsault 30 %","w3.unit":"par bouteille","w3.more":"Fiche technique +",
+      "w3.terroir":"Schiste et argile, exposition nord, 260 m","w3.yield":"36 hl/ha",
+      "w3.vinif":"Pressurage direct, débourbage à froid, levures indigènes",
+      "w3.age":"4 mois en cuve inox","w3.garde":"2 ans","w3.pack":"Caisses de 6, 100 caisses par palette",
+      "w3.tasting":"Rose pâle, groseille, herbes sauvages et finale sèche et texturée. Conçu pour les cartes au verre et les terrasses d'été.",
+      "w3.allocation":"Allocation 2026 : 1 100 bouteilles",
+      "export.title":"Export",
+      "export.note":"60 % de la production quitte la France. Environ 55 000 bouteilles par an.",
+      "export.intro":"Nous travaillons avec un importateur par marché et protégeons son territoire. Voici les partenaires actuels et les conditions d'expédition.",
+      "export.markets":"Marchés et partenaires",
+      "th.market":"Marché","th.partner":"Partenaire","th.terms":"Conditions","th.lead":"Délai","th.status":"Statut",
+      "mk.uk":"Importateur, Londres","mk.de":"Distributeur, Hambourg","mk.nl":"Agent, Amsterdam","mk.us":"Importateur, New York","mk.jp":"Importateur, Tokyo",
+      "lt.68":"6–8 semaines","lt.57":"5–7 semaines","lt.810":"8–10 semaines","lt.1012":"10–12 semaines",
+      "st.open":"Ouvert pour 2026","st.active":"Actif",
+      "export.terms":"Conditions",
+      "ex.moq":"Commande minimum","ex.moqval":"Une palette — 600 bouteilles, cuvées mixtes autorisées",
+      "ex.pack":"Conditionnement","ex.packval":"Caisses de 6, 100 caisses par palette, 11 palettes par conteneur 20 pieds",
+      "ex.inc":"Incoterms","ex.incval":"EXW, FOB Fos-sur-Mer, CIF sur demande",
+      "ex.pay":"Paiement","ex.payval":"30 % à la commande, solde contre documents",
+      "ex.alloc":"Allocation","ex.allocval":"Confirmée chaque janvier, après la vendange précédente",
+      "ex.docs":"Documents d'expédition",
+      "doc.1":"Certificats VI1 et VI2","doc.2":"Certificat d'analyse par lot","doc.3":"Certificat d'inspection bio (TRACES NT)",
+      "doc.4":"Étiquette validée pour chaque marché","doc.5":"Facture commerciale et liste de colisage","doc.6":"Certificat sanitaire sur demande",
+      "ex.side":"En bref",
+      "ex.s1t":"Production annuelle","ex.s1v":"≈ 55 000 bouteilles",
+      "ex.s2t":"Part exportée","ex.s2v":"60 % du volume",
+      "ex.s3t":"Marchés servis","ex.s3v":"5 pays, un importateur par marché",
+      "ex.s4t":"Salons","ex.s4v":"Wine Paris (février), ProWein Düsseldorf (mars), London Wine Fair (mai)",
+      "cert.1t":"Bio UE","cert.1v":"Certifié Ecocert, FR-BIO-01, depuis 2019.",
+      "cert.2t":"USDA NOP","cert.2v":"Certification équivalente pour les États-Unis.",
+      "cert.3t":"Traçabilité","cert.3v":"Registres parcelle-bouteille, numéro de lot sur chaque caisse.",
+      "contact.title":"Demander une allocation",
+      "contact.note":"Réservé aux professionnels. Réponse sous deux jours ouvrés.",
+      "contact.p":"Indiquez votre société, votre marché et le volume envisagé. Nous vous envoyons la tarif, les fiches techniques et le calendrier d'expédition.",
+      "form.company":"Société","form.name":"Nom du contact","form.email":"Email","form.country":"Pays","form.other":"Autre",
+      "form.volume":"Volume (palettes)","form.wine":"Vin souhaité","form.all":"Les trois cuvées",
+      "form.message":"Message","form.ph":"Marché visé, réseau de distribution, échéance…",
+      "form.submit":"Envoyer la demande",
+      "form.note":"Formulaire de démonstration : rien n'est envoyé et aucune donnée n'est conservée.",
+      "form.ok":"Merci. Votre demande est enregistrée localement pour la démonstration — aucun message n'a été envoyé.",
+      "foot.addr":"Faugères, Hérault, France. Domaine fictif créé pour une démonstration de design.",
+      "foot.legal":"Mentions","foot.legal1":"Mentions légales","foot.legal2":"Confidentialité",
+      "foot.credits":"Crédits","foot.creditsval":"Typographie : Instrument Serif et IBM Plex, sous licence SIL Open Font. Aucune photographie utilisée.",
+      "foot.alcohol":"L'abus d'alcool est dangereux pour la santé. La vente d'alcool aux mineurs est interdite. Ceci est un site de démonstration ; le domaine, les personnes, les prix et les chiffres sont fictifs."
+    }
+  };
+
+  var lang = 'en';
+  var nodes = document.querySelectorAll('[data-i18n]');
+  var phNodes = document.querySelectorAll('[data-i18n-ph]');
+  var originals = {};
+  nodes.forEach(function(n){ originals[n.getAttribute('data-i18n')] = n.innerHTML; });
+
+  function setLang(l){
+    lang = l;
+    document.documentElement.lang = l;
+    document.querySelectorAll('.lang button').forEach(function(b){
+      b.setAttribute('aria-pressed', String(b.getAttribute('data-lang') === l));
+    });
+    nodes.forEach(function(n){
+      var k = n.getAttribute('data-i18n');
+      var v = (l === 'fr' && I18N.fr[k]) ? I18N.fr[k] : originals[k];
+      if (v !== undefined) n.innerHTML = v;
+    });
+    phNodes.forEach(function(n){
+      var k = n.getAttribute('data-i18n-ph');
+      if (l === 'fr' && I18N.fr[k]) n.setAttribute('placeholder', I18N.fr[k]);
+      else n.removeAttribute('placeholder');
+    });
+    try { localStorage.setItem('hautes-terres-lang', l); } catch(e) {}
+  }
+
+  document.querySelectorAll('.lang button').forEach(function(b){
+    b.addEventListener('click', function(){ setLang(b.getAttribute('data-lang')); });
+  });
+  var saved = null;
+  try { saved = localStorage.getItem('hautes-terres-lang'); } catch(e) {}
+  if (saved === 'fr') setLang('fr');
+
+  /* Age gate */
+  var gate = document.getElementById('ageGate');
+  var refusal = document.getElementById('ageRefusal');
+  var seen = false;
+  try { seen = sessionStorage.getItem('hautes-terres-age') === 'ok'; } catch(e) {}
+  if (seen) { gate.hidden = true; } else {
+    document.getElementById('ageYes').focus();
+  }
+  document.getElementById('ageYes').addEventListener('click', function(){
+    gate.hidden = true;
+    try { sessionStorage.setItem('hautes-terres-age','ok'); } catch(e) {}
+  });
+  document.getElementById('ageNo').addEventListener('click', function(){
+    refusal.style.display = 'block';
+  });
+
+  /* Wine disclosure */
+  document.querySelectorAll('.wine-head').forEach(function(head){
+    head.addEventListener('click', function(){
+      var panel = document.getElementById(head.getAttribute('aria-controls'));
+      var open = head.getAttribute('aria-expanded') === 'true';
+      head.setAttribute('aria-expanded', String(!open));
+      panel.classList.toggle('is-open', !open);
+      var k = head.querySelector('.disclosure');
+      if (k) k.textContent = (lang === 'fr')
+        ? (open ? 'Fiche technique +' : 'Fermer −')
+        : (open ? 'Technical sheet +' : 'Close −');
+      if (!open) panel.scrollIntoView({behavior:'smooth', block:'nearest'});
+    });
+  });
+
+  /* Form */
+  var form = document.getElementById('allocationForm');
+  var statusEl = document.getElementById('formStatus');
+  form.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    if (!form.checkValidity()) { form.reportValidity(); return; }
+    statusEl.textContent = (lang === 'fr')
+      ? I18N.fr['form.ok']
+      : 'Thank you. Your request is recorded locally for the demonstration — no message was sent.';
+    statusEl.style.display = 'block';
+    form.reset();
+  });
+
+  /* Reveal on scroll */
+  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
+    var targets = document.querySelectorAll('.section .wrap > *, .hero > *');
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, {rootMargin:'0px 0px -40px 0px', threshold:.08});
+    targets.forEach(function(t){ t.classList.add('reveal'); io.observe(t); });
+  }
+})();
+</script>
+</body>
+</html>
