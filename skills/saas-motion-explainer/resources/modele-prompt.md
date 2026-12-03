@@ -1,0 +1,1 @@
+Modèle de prompt en 8 sections + le prompt qui écrit le prompt

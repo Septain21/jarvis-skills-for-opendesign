@@ -1,0 +1,3 @@
+This is a storyboard template for a 30-second product video (1920×1080 at 60 fps, with 9:16 and 1:1 recadrages). It uses an eight-row table: an opening “Accroche,” two “Problème” beats, three “Solution” beats, one “Résultat,” and a closing “Fin” at 27,0 → 30,0 showing “Logo + CTA.”
+
+Before validation, every scene needs a single focal point and a time; the real product must appear rather than decorative UI; key text gets about “1,5 s de lecture”; the logo and CTA need at least 2.5 seconds; and busy scenes are flagged “à recomposer” for 9:16. The total must add up to exactly 30 seconds.

@@ -1,0 +1,3 @@
+# 06 — Retouches et rendu
+
+« 20 styles visuels (Partie 2) » : le document associe chaque style à un moment d’usage et à un exemple. « Nommer un style dans le prompt change complètement le résultat. » Pour un rendu soigné, il renvoie à la section « LOOK » ; en cas de test rapide, l’exemple proposé suffit. « Ajouter à la fin de n'importe quel exemple pour avoir la boucle de critique : » est suggéré, puis un rappel : « un style ne remplace pas les règles du skill ». La fin propose « Choisir vite » pour orienter selon l’objectif.
