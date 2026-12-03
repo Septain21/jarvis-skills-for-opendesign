@@ -206,12 +206,8 @@ textarea{resize:vertical;min-height:92px}
 .age-actions button:hover{opacity:.86}
 .age-refusal{font-size:12.5px;margin-top:16px;color:rgba(239,235,226,.75);display:none}
 
-/* Reveal */
-.reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
-.reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  .reveal{opacity:1;transform:none;transition:none}
   *{animation:none!important;transition:none!important}
 }
 </style>
@@ -744,16 +740,6 @@ textarea{resize:vertical;min-height:92px}
     form.reset();
   });
 
-  /* Reveal on scroll */
-  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
-    var targets = document.querySelectorAll('.section .wrap > *, .hero > *');
-    var io = new IntersectionObserver(function(entries){
-      entries.forEach(function(e){
-        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
-      });
-    }, {rootMargin:'0px 0px -40px 0px', threshold:.08});
-    targets.forEach(function(t){ t.classList.add('reveal'); io.observe(t); });
-  }
 })();
 </script>
 </body>
