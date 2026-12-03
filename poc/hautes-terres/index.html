@@ -154,7 +154,7 @@ a{color:inherit}
 .status::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--garrigue);flex:none}
 .status.open::before{background:var(--oxide)}
 .export-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:clamp(28px,5vw,64px);margin-top:clamp(30px,4vw,48px)}
-.export-note{background:var(--paper-2);border:1px solid var(--line);padding:22px 22px 18px}
+.export-note{background:var(--paper-2);align-self:start;border:1px solid var(--line);padding:22px 22px 18px}
 .export-note h3{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;margin:0 0 14px;color:var(--muted);font-weight:500}
 .export-note dl{margin:0;display:grid;gap:10px}
 .export-note dt{font-size:13px;font-weight:500}
@@ -450,11 +450,11 @@ textarea{resize:vertical;min-height:92px}
           </tr>
         </thead>
         <tbody>
-          <tr><td>United Kingdom</td><td data-i18n="mk.uk">Importer, London</td><td>FOB Fos-sur-Mer</td><td data-i18n="lt.68">6–8 weeks</td><td><span class="status open" data-i18n="st.open">Open for 2026</span></td></tr>
-          <tr><td>Germany</td><td data-i18n="mk.de">Distributor, Hamburg</td><td>FOB Fos-sur-Mer</td><td data-i18n="lt.68">6–8 weeks</td><td><span class="status open" data-i18n="st.open">Open for 2026</span></td></tr>
-          <tr><td>Netherlands, Belgium</td><td data-i18n="mk.nl">Agent, Amsterdam</td><td>FOB Fos-sur-Mer</td><td data-i18n="lt.57">5–7 weeks</td><td><span class="status" data-i18n="st.active">Active</span></td></tr>
-          <tr><td>United States</td><td data-i18n="mk.us">Importer, New York</td><td>FOB Fos-sur-Mer</td><td data-i18n="lt.810">8–10 weeks</td><td><span class="status" data-i18n="st.active">Active</span></td></tr>
-          <tr><td>Japan</td><td data-i18n="mk.jp">Importer, Tokyo</td><td>CIF Yokohama</td><td data-i18n="lt.1012">10–12 weeks</td><td><span class="status open" data-i18n="st.open">Open for 2026</span></td></tr>
+          <tr><td data-i18n="mk.c1">United Kingdom</td><td data-i18n="mk.uk">Importer, London</td><td>FOB Fos-sur-Mer</td><td data-i18n="lt.68">6–8 weeks</td><td><span class="status open" data-i18n="st.open">Open for 2026</span></td></tr>
+          <tr><td data-i18n="mk.c2">Germany</td><td data-i18n="mk.de">Distributor, Hamburg</td><td>FOB Fos-sur-Mer</td><td data-i18n="lt.68">6–8 weeks</td><td><span class="status open" data-i18n="st.open">Open for 2026</span></td></tr>
+          <tr><td data-i18n="mk.c3">Netherlands, Belgium</td><td data-i18n="mk.nl">Agent, Amsterdam</td><td>FOB Fos-sur-Mer</td><td data-i18n="lt.57">5–7 weeks</td><td><span class="status" data-i18n="st.active">Active</span></td></tr>
+          <tr><td data-i18n="mk.c4">United States</td><td data-i18n="mk.us">Importer, New York</td><td>FOB Fos-sur-Mer</td><td data-i18n="lt.810">8–10 weeks</td><td><span class="status" data-i18n="st.active">Active</span></td></tr>
+          <tr><td data-i18n="mk.c5">Japan</td><td data-i18n="mk.jp">Importer, Tokyo</td><td>CIF Yokohama</td><td data-i18n="lt.1012">10–12 weeks</td><td><span class="status open" data-i18n="st.open">Open for 2026</span></td></tr>
         </tbody>
       </table>
 
@@ -628,6 +628,7 @@ textarea{resize:vertical;min-height:92px}
       "export.intro":"Nous travaillons avec un importateur par marché et protégeons son territoire. Voici les partenaires actuels et les conditions d'expédition.",
       "export.markets":"Marchés et partenaires",
       "th.market":"Marché","th.partner":"Partenaire","th.terms":"Conditions","th.lead":"Délai","th.status":"Statut",
+      "mk.c1":"Royaume-Uni","mk.c2":"Allemagne","mk.c3":"Pays-Bas, Belgique","mk.c4":"États-Unis","mk.c5":"Japon",
       "mk.uk":"Importateur, Londres","mk.de":"Distributeur, Hambourg","mk.nl":"Agent, Amsterdam","mk.us":"Importateur, New York","mk.jp":"Importateur, Tokyo",
       "lt.68":"6–8 semaines","lt.57":"5–7 semaines","lt.810":"8–10 semaines","lt.1012":"10–12 semaines",
       "st.open":"Ouvert pour 2026","st.active":"Actif",
@@ -650,7 +651,7 @@ textarea{resize:vertical;min-height:92px}
       "cert.3t":"Traçabilité","cert.3v":"Registres parcelle-bouteille, numéro de lot sur chaque caisse.",
       "contact.title":"Demander une allocation",
       "contact.note":"Réservé aux professionnels. Réponse sous deux jours ouvrés.",
-      "contact.p":"Indiquez votre société, votre marché et le volume envisagé. Nous vous envoyons la tarif, les fiches techniques et le calendrier d'expédition.",
+      "contact.p":"Indiquez votre société, votre marché et le volume envisagé. Nous vous envoyons la grille tarifaire, les fiches techniques et le calendrier d'expédition.",
       "form.company":"Société","form.name":"Nom du contact","form.email":"Email","form.country":"Pays","form.other":"Autre",
       "form.volume":"Volume (palettes)","form.wine":"Vin souhaité","form.all":"Les trois cuvées",
       "form.message":"Message","form.ph":"Marché visé, réseau de distribution, échéance…",
@@ -686,6 +687,9 @@ textarea{resize:vertical;min-height:92px}
       if (l === 'fr' && I18N.fr[k]) n.setAttribute('placeholder', I18N.fr[k]);
       else n.removeAttribute('placeholder');
     });
+    document.title = (l === 'fr')
+      ? 'Domaine des Hautes Terres — Faugères AOP, bio, export'
+      : 'Domaine des Hautes Terres — Faugères AOP, organic, export';
     try { localStorage.setItem('hautes-terres-lang', l); } catch(e) {}
   }
 
